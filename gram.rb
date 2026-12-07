@@ -5,21 +5,21 @@
 class Gram < Formula
   desc "Speakeasy AI Control Plane CLI (deprecated gram command; use the cli formula)"
   homepage "https://ai.speakeasy.com"
-  version "0.19.6"
+  version "0.19.5"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/speakeasy-api/aicp/releases/download/cli@0.19.6/speakeasy_darwin_amd64.zip"
-      sha256 "1f749d032ae038039794624b0357dd2c96b8924e54a32c34f831714bc1415781"
+      url "https://github.com/speakeasy-api/gram/releases/download/cli@0.19.5/speakeasy_darwin_amd64.zip"
+      sha256 "2dc72a437ed6118f4af9cf9e8b5c968ffba225a7409ade896d0bd22ffe3ebe10"
 
       define_method(:install) do
         bin.install "speakeasy" => "gram"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/speakeasy-api/aicp/releases/download/cli@0.19.6/speakeasy_darwin_arm64.zip"
-      sha256 "a89384486927f3b2726e0e9371e8e88e8b22551ad2d060f4cefe9255e6c95164"
+      url "https://github.com/speakeasy-api/gram/releases/download/cli@0.19.5/speakeasy_darwin_arm64.zip"
+      sha256 "7a8ded881da36ad601f879e7075de204a6671c5900da6088235918c103bf6c3e"
 
       define_method(:install) do
         bin.install "speakeasy" => "gram"
@@ -29,15 +29,15 @@ class Gram < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/speakeasy-api/aicp/releases/download/cli@0.19.6/speakeasy_linux_amd64.zip"
-      sha256 "92fca0a93f97e5f50a258631061d08116601bff51856f02394a68d62cacf677a"
+      url "https://github.com/speakeasy-api/gram/releases/download/cli@0.19.5/speakeasy_linux_amd64.zip"
+      sha256 "227d5dceca891e4de1a619b0777938e3d2a3a6fe4d4a4f9af41ffd550aa6e6ad"
       define_method(:install) do
         bin.install "speakeasy" => "gram"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/speakeasy-api/aicp/releases/download/cli@0.19.6/speakeasy_linux_arm64.zip"
-      sha256 "4f46000d7d9fb844d516ae380158c7690eb89069c5501c4dec2f55d636dda903"
+      url "https://github.com/speakeasy-api/gram/releases/download/cli@0.19.5/speakeasy_linux_arm64.zip"
+      sha256 "da47c0ecc47714cc8162c517ec571ae04756e6f9ed94f8353e76fd8b3d0b0dc7"
       define_method(:install) do
         bin.install "speakeasy" => "gram"
       end
