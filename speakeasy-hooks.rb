@@ -5,21 +5,21 @@
 class SpeakeasyHooks < Formula
   desc "Speakeasy observability hooks for coding agents"
   homepage "https://app.getgram.ai"
-  version "0.0.1"
+  version "0.3.60"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.0.1/speakeasy-hooks_darwin_amd64.zip"
-      sha256 "e9d48614fef28f18562d5ce19ef6981e37e7fc00b6a19f11ac493bb672eb0fe3"
+      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.3.60/speakeasy-hooks_darwin_amd64.zip"
+      sha256 "3745ca4a1833462ae3931030f9e32a9a66a4b7379ab9ac13f66edcd0c7148163"
 
       define_method(:install) do
         bin.install "speakeasy-hooks"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.0.1/speakeasy-hooks_darwin_arm64.zip"
-      sha256 "009db1be01bb471c388f60e40113edc45171d4238f3f21206e29bb97fc2aad2d"
+      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.3.60/speakeasy-hooks_darwin_arm64.zip"
+      sha256 "5d2ff1c34378ae6b8da04635ea5a0d3267729fe40ad079e959514e84eb61233f"
 
       define_method(:install) do
         bin.install "speakeasy-hooks"
@@ -29,15 +29,15 @@ class SpeakeasyHooks < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.0.1/speakeasy-hooks_linux_amd64.zip"
-      sha256 "8786434e914658b1527f2be7d22545f4c883433373fe366debeb8777799a8624"
+      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.3.60/speakeasy-hooks_linux_amd64.zip"
+      sha256 "d14d576c04de3a88ec5abae1f976dc1266e82942a8d984e0a6f03712b70b3e8e"
       define_method(:install) do
         bin.install "speakeasy-hooks"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.0.1/speakeasy-hooks_linux_arm64.zip"
-      sha256 "2ec2fbc731fe1a0d39f12eb1d026b714ade1ba058593da3d023a77fa8d7e991f"
+      url "https://github.com/speakeasy-api/aicp/releases/download/hooks@0.3.60/speakeasy-hooks_linux_arm64.zip"
+      sha256 "f17de4c9b097c58e4bb006ace9950c425e28f8829396b68a85d9981313368b69"
       define_method(:install) do
         bin.install "speakeasy-hooks"
       end
