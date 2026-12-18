@@ -5,13 +5,13 @@
 class Speakeasy < Formula
   desc "The Speakeasy CLI for interacting with the Speakeasy Platform"
   homepage "https://www.speakeasy.com"
-  version "1.814.6"
+  version "1.814.7"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_darwin_amd64.zip"
-      sha256 "d0f4acd8406710d1f52d11601d7b41ac410ec3f16f73157124b9cb521275eb9c"
+      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_darwin_amd64.zip"
+      sha256 "60cf899c22e4e40abbaa81c330224af39d6e5eb4f4feac5bbb1cf975b29d2bd5"
 
       define_method(:install) do
         bin.install "speakeasy"
@@ -21,8 +21,8 @@ class Speakeasy < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_darwin_arm64.zip"
-      sha256 "230338f0b42d30092772824cb6f79129838c571e6d59e29b85a1b6f1a0a93373"
+      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_darwin_arm64.zip"
+      sha256 "79c2e86607de99cd58cc5a53a8619387e3cfcf13b3b059c46e6b7f625c8de02a"
 
       define_method(:install) do
         bin.install "speakeasy"
@@ -35,8 +35,8 @@ class Speakeasy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_linux_amd64.zip"
-      sha256 "25e0c959b4fb9749f97bde486d98fe6ac974919f732b662aa7247d3449890271"
+      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_linux_amd64.zip"
+      sha256 "7ad70e1d69c67ede0c31d248ffcfe14eedbe92617ecfc8a734484cd18f776acc"
       define_method(:install) do
         bin.install "speakeasy"
         bash_completion.install "completions/speakeasy.bash" => "speakeasy"
@@ -45,8 +45,8 @@ class Speakeasy < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.6/speakeasy_linux_arm64.zip"
-      sha256 "1eaf329cd8df61e8a362765dd73b76585a507f159e177fd3ef319fbd2ef60d98"
+      url "https://github.com/speakeasy-api/speakeasy/releases/download/v1.814.7/speakeasy_linux_arm64.zip"
+      sha256 "876fdff0328c0638d9c4a968da232f2e3a40c1e6ceef040e0b46a63cb6e1a146"
       define_method(:install) do
         bin.install "speakeasy"
         bash_completion.install "completions/speakeasy.bash" => "speakeasy"
